@@ -1,0 +1,18 @@
+Rows in case_reports.xlsx: 45
+Drug not found in knowledge base: 0
+Could not be classified (missing reference values or expert category): 0
+Rows used for agreement statistics: 45
+Percent agreement: 91.1%
+Cohen's kappa (unweighted): 0.866 -> 'almost perfect' agreement (Landis & Koch 1977)
+Cohen's kappa (linear weighted): 0.898
+
+Agreement by expert category:
+ Non-toxic          n = 14  agreement = 92.9%
+ Toxic              n = 16  agreement = 87.5%
+ Potentially fatal  n = 15  agreement = 93.3%
+
+Disagreements (study these for your Discussion chapter):
+ case C42: morphine 0.28 mg/L -> expert: Toxic, app: Potentially fatal (Comatose-fatal range)
+ case C43: alprazolam 0.08 mg/L -> expert: Potentially fatal, app: Toxic (Above therapeutic range)
+ case C44: amitriptyline 1.4 mg/L -> expert: Toxic, app: Potentially fatal (Comatose-fatal range)
+ case C45: diazepam 1.2 mg/L -> expert: Non-toxic, app: Toxic (Above therapeutic range)

@@ -1,0 +1,8 @@
+Scenario ID,Scenario Description,Input Data,Specimen Site,Expected Output,Actual Output,Status
+S1,Drug at therapeutic value,"[{'name': 'diazepam', 'value': 0.5, 'unit': 'mg/L'}]",Femoral (peripheral) blood,Therapeutic range,Therapeutic range,PASS
+S2,Drug at exact toxic threshold,"[{'name': 'diazepam', 'value': 1.5, 'unit': 'mg/L'}]",Femoral (peripheral) blood,Toxic range,Toxic range,PASS
+S3,Unit conversion (ng/mL to mg/L),"[{'name': 'fentanyl', 'value': 2.0, 'unit': 'ng/mL'}]",Femoral (peripheral) blood,Therapeutic range,Therapeutic range,PASS
+S4,Fuzzy name matching with misspelling,"[{'name': 'amitryptiline', 'value': 0.1, 'unit': 'mg/L'}]",Femoral (peripheral) blood,Therapeutic range,Therapeutic range,PASS
+S5,High PMR drug (Vd >= 3 L/kg) in heart blood,"[{'name': 'amitriptyline', 'value': 0.8, 'unit': 'mg/L'}]",Heart (central) blood,Toxic range,Toxic range,PASS
+S6,Opioid + Benzodiazepine combination,"[{'name': 'morphine', 'value': 0.05, 'unit': 'mg/L'}, {'name': 'alprazolam', 'value': 0.03, 'unit': 'mg/L'}]",Femoral (peripheral) blood,Therapeutic range for each,"Therapeutic range, Therapeutic range",PASS
+S7,Drug not in knowledge base,"[{'name': 'unknowncompoundxyz', 'value': 5.0, 'unit': 'mg/L'}]",Femoral (peripheral) blood,Not found,Not found,PASS

@@ -1,0 +1,6 @@
+Participants: 15
+Mean SUS: 88.8
+SD: 9.0
+Median: 90.0
+Min-Max: 72.5 - 100.0
+A score of about 68 is commonly cited as average usability (Sauro, 2011).
